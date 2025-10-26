@@ -44,7 +44,7 @@ class _BarcodeScannerScreenState extends State<BarcodeScannerScreen> {
     super.initState();
     // Initialize the controller
     controller = MobileScannerController(
-      // Optimize for single detection.
+      // Optimize for single detection
       detectionSpeed: DetectionSpeed.noDuplicates,
       torchEnabled: false,
     );
