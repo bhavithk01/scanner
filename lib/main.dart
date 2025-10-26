@@ -73,7 +73,7 @@ class _BarcodeScannerScreenState extends State<BarcodeScannerScreen> {
   }
 
   // Function to handle the detection event
-  void _onBarcodeDetect(BarcodeCapture capture) { 
+  void _onBarcodeDetect(BarcodeCapture capture) {
     // Check if we are currently scanning and a code was detected
     if (isScanning && capture.barcodes.isNotEmpty) {
       final String code = capture.barcodes.first.rawValue ?? 'No Data';
